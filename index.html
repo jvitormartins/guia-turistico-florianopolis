@@ -256,53 +256,6 @@
             margin-top: 10px;
         }
 
-        .roteiro-dia {
-            background: white;
-            margin-bottom: 30px;
-            padding: 25px;
-            border-radius: 12px;
-            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
-            border-left: 5px solid #e74c3c;
-        }
-
-        .roteiro-dia h3 {
-            color: #e74c3c;
-            font-size: 1.6em;
-            margin-bottom: 20px;
-            font-weight: 700;
-        }
-
-        .periodo {
-            margin-bottom: 20px;
-        }
-
-        .periodo h4 {
-            color: #2c3e50;
-            font-size: 1.2em;
-            margin-bottom: 10px;
-            font-weight: 600;
-        }
-
-        .periodo ul {
-            list-style: none;
-            padding-left: 0;
-        }
-
-        .periodo li {
-            padding: 8px 0;
-            border-bottom: 1px solid #ecf0f1;
-            position: relative;
-            padding-left: 20px;
-        }
-
-        .periodo li:before {
-            content: "✓";
-            color: #27ae60;
-            font-weight: bold;
-            position: absolute;
-            left: 0;
-        }
-
         .evento {
             background: linear-gradient(135deg, #ff6b6b, #ee5a24);
             color: white;
@@ -333,6 +286,164 @@
             margin-left: 20px;
         }
 
+        /* ESTILOS PARA A TELA INICIAL */
+        .welcome-section {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .welcome-title {
+            font-size: 3em;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .welcome-subtitle {
+            font-size: 1.4em;
+            color: #7f8c8d;
+            margin-bottom: 30px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(52, 152, 219, 0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-number {
+            font-size: 3em;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .highlight-card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            border-left: 5px solid #e74c3c;
+            transition: transform 0.3s ease;
+        }
+
+        .highlight-card:hover {
+            transform: translateY(-3px);
+        }
+
+        .highlight-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+
+        .highlight-title {
+            font-size: 1.5em;
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .highlight-description {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .climate-card {
+            background: linear-gradient(135deg, #f39c12, #e67e22);
+            color: white;
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .climate-title {
+            font-size: 1.8em;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .climate-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .climate-item {
+            text-align: center;
+        }
+
+        .climate-value {
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .climate-label {
+            opacity: 0.9;
+        }
+
+        .quick-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .quick-link {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: 2px solid transparent;
+        }
+
+        .quick-link:hover {
+            transform: translateY(-3px);
+            border-color: #3498db;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .quick-link-icon {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .quick-link-title {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
         @media (max-width: 768px) {
             .header h1 {
                 font-size: 2em;
@@ -359,18 +470,30 @@
             .links {
                 justify-content: center;
             }
+
+            .welcome-title {
+                font-size: 2.2em;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .highlights-grid {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
 </head>
 <body>
     <header class="header">
         <h1>🏖️ Guia Turístico Florianópolis</h1>
-        <p>20-22 Novembro 2025 | Ilha da Magia | Guia Completo com 42 Praias</p>
+        <p>Novembro 2025 | Ilha da Magia | Guia Completo</p>
     </header>
 
     <div class="container">
         <nav class="tabs">
-            <button class="tab-button active" onclick="openTab(event, 'roteiro')">🗓️ Roteiro</button>
+            <button class="tab-button active" onclick="openTab(event, 'inicio')">🏠 Início</button>
             <button class="tab-button" onclick="openTab(event, 'praias')">🏖️ Praias</button>
             <button class="tab-button" onclick="openTab(event, 'restaurantes')">🍽️ Restaurantes</button>
             <button class="tab-button" onclick="openTab(event, 'bares')">🍺 Vida Noturna</button>
@@ -380,97 +503,114 @@
             <button class="tab-button" onclick="openTab(event, 'dicas')">💡 Dicas</button>
         </nav>
 
-        <!-- ROTEIRO -->
-        <div class="tab-content active" id="roteiro">
-            <h2 class="section-title">Roteiro Sugerido - 3 Dias</h2>
-            
-            <div class="roteiro-dia">
-                <h3>Dia 1 - 20/11 (Quinta-feira) - Chegada e Região Leste</h3>
-                
-                <div class="periodo">
-                    <h4>🌅 Manhã (9h-12h)</h4>
-                    <ul>
-                        <li>Check-in na hospedagem próximo à Lagoa da Conceição</li>
-                        <li>Café da manhã na Lagoa da Conceição</li>
-                        <li>Passeio pelo centro da Lagoa</li>
-                    </ul>
+        <!-- TELA INICIAL -->
+        <div class="tab-content active" id="inicio">
+            <div class="welcome-section">
+                <h2 class="welcome-title">Bem-vindo à Ilha da Magia! ✨</h2>
+                <p class="welcome-subtitle">Descubra tudo o que Florianópolis tem para oferecer neste guia completo para sua viagem em novembro de 2025</p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">42</div>
+                    <div class="stat-label">Praias Catalogadas</div>
                 </div>
-                
-                <div class="periodo">
-                    <h4>☀️ Tarde (13h-18h)</h4>
-                    <ul>
-                        <li>Almoço no <strong>Boka's Lagoa</strong> (Av. das Rendeiras, 1750) - Tel: (48) 3365-3950</li>
-                        <li><strong>Praia da Barra da Lagoa</strong> - banho de mar e relaxamento</li>
-                        <li>Lanche no <strong>Vereda Tropical</strong></li>
-                    </ul>
+                <div class="stat-card" style="background: linear-gradient(135deg, #e74c3c, #c0392b);">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Restaurantes</div>
                 </div>
-                
-                <div class="periodo">
-                    <h4>🌃 Noite (19h-24h)</h4>
-                    <ul>
-                        <li>Jantar no <strong>Rancho de Canoa</strong> (R. Laurindo José de Souza, 188) - Tel: (48) 3232-3639</li>
-                        <li>🎉 <strong>OPÇÃO:</strong> Folianópolis 2025 - evento coincide com sua viagem!</li>
-                    </ul>
+                <div class="stat-card" style="background: linear-gradient(135deg, #f39c12, #e67e22);">
+                    <div class="stat-number">30+</div>
+                    <div class="stat-label">Bares e Baladas</div>
+                </div>
+                <div class="stat-card" style="background: linear-gradient(135deg, #27ae60, #229954);">
+                    <div class="stat-number">100+</div>
+                    <div class="stat-label">Pontos de Interesse</div>
                 </div>
             </div>
 
-            <div class="roteiro-dia">
-                <h3>Dia 2 - 21/11 (Sexta-feira) - Sul da Ilha</h3>
-                
-                <div class="periodo">
-                    <h4>🌅 Manhã (8h-12h)</h4>
-                    <ul>
-                        <li><strong>ESCOLHA UMA OPÇÃO:</strong></li>
-                        <li>🥾 <strong>Trilha Lagoinha do Leste</strong> (saída Pântano do Sul) - 2h cada trecho</li>
-                        <li>🚤 <strong>Passeio de barco à Ilha do Campeche</strong> (saída Armação)</li>
-                    </ul>
-                </div>
-                
-                <div class="periodo">
-                    <h4>☀️ Tarde (13h-18h)</h4>
-                    <ul>
-                        <li>Almoço no <strong>Zeca Bar</strong> (Av. Pequeno Príncipe, 3348 - Campeche) - Tel: (48) 3338-4448</li>
-                        <li><strong>Praia do Campeche</strong> - uma das mais bonitas de Floripa</li>
-                        <li>Relaxamento na praia</li>
-                    </ul>
-                </div>
-                
-                <div class="periodo">
-                    <h4>🌃 Noite (19h-24h)</h4>
-                    <ul>
-                        <li>Volta à Lagoa da Conceição</li>
-                        <li>Jantar no <strong>Artesano Pizza Bar</strong> - Tel: (48) 3236-0000</li>
-                        <li>🍺 <strong>Bares:</strong> Rufus Bar → Boni's Bar → Desterro Bar</li>
-                    </ul>
+            <div class="climate-card">
+                <h3 class="climate-title">🌤️ Clima Perfeito em Novembro</h3>
+                <p>Primavera com menos chuvas, dias mais longos e temperaturas ideais para curtir as praias!</p>
+                <div class="climate-info">
+                    <div class="climate-item">
+                        <div class="climate-value">19°C - 25°C</div>
+                        <div class="climate-label">Temperatura</div>
+                    </div>
+                    <div class="climate-item">
+                        <div class="climate-value">Primavera</div>
+                        <div class="climate-label">Estação</div>
+                    </div>
+                    <div class="climate-item">
+                        <div class="climate-value">Menos Chuvas</div>
+                        <div class="climate-label">Precipitação</div>
+                    </div>
+                    <div class="climate-item">
+                        <div class="climate-value">Dias Longos</div>
+                        <div class="climate-label">Luminosidade</div>
+                    </div>
                 </div>
             </div>
 
-            <div class="roteiro-dia">
-                <h3>Dia 3 - 22/11 (Sábado) - Norte da Ilha</h3>
-                
-                <div class="periodo">
-                    <h4>🌅 Manhã (9h-13h)</h4>
-                    <ul>
-                        <li><strong>Praia de Canasvieiras</strong> - águas calmas e mornas</li>
-                        <li>Almoço no <strong>Porto 45</strong> (R. das Gaivotas, 850 - Ingleses) - Tel: (48) 99117-0545</li>
-                    </ul>
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <div class="highlight-icon">🏖️</div>
+                    <h3 class="highlight-title">Praias Paradisíacas</h3>
+                    <p class="highlight-description">Desde as águas calmas de Canasvieiras até as ondas perfeitas da Joaquina. Descubra praias para todos os gostos, organizadas por região para facilitar seu planejamento.</p>
                 </div>
-                
-                <div class="periodo">
-                    <h4>☀️ Tarde (14h-18h)</h4>
-                    <ul>
-                        <li><strong>Praia de Jurerê Internacional</strong></li>
-                        <li>Lanche no <strong>Acqua Plage</strong> ou <strong>Café de La Musique</strong></li>
-                    </ul>
+
+                <div class="highlight-card">
+                    <div class="highlight-icon">🍽️</div>
+                    <h3 class="highlight-title">Gastronomia Excepcional</h3>
+                    <p class="highlight-description">Frutos do mar frescos, culinária açoriana tradicional e restaurantes internacionais. Desde botecos autênticos até alta gastronomia francesa.</p>
                 </div>
+
+                <div class="highlight-card">
+                    <div class="highlight-icon">🏛️</div>
+                    <h3 class="highlight-title">Rica História e Cultura</h3>
+                    <p class="highlight-description">Mercado Público histórico, arquitetura açoriana preservada, museus e centros culturais que contam a história da Ilha da Magia.</p>
+                </div>
+
+                <div class="highlight-card">
+                    <div class="highlight-icon">🏄‍♂️</div>
+                    <h3 class="highlight-title">Esportes Aquáticos</h3>
+                    <p class="highlight-description">Capital brasileira do surf e kitesurf! Escolas especializadas, equipamentos para aluguel e spots perfeitos para todos os níveis.</p>
+                </div>
+
+                <div class="highlight-card">
+                    <div class="highlight-icon">🌃</div>
+                    <h3 class="highlight-title">Vida Noturna Vibrante</h3>
+                    <p class="highlight-description">Da animada Lagoa da Conceição aos beach clubs exclusivos de Jurerê Internacional. Bares, pubs e baladas para todos os estilos.</p>
+                </div>
+
+                <div class="highlight-card">
+                    <div class="highlight-icon">🎉</div>
+                    <h3 class="highlight-title">Eventos Especiais</h3>
+                    <p class="highlight-description">Coincidindo com sua viagem: o Folianópolis 2025! Micareta com grandes nomes da música baiana e nacional de 20 a 22 de novembro.</p>
+                </div>
+            </div>
+
+            <div class="item" style="text-align: center; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; border-left: none;">
+                <h3 style="color: white; font-size: 1.8em; margin-bottom: 20px;">🚀 Comece Sua Exploração</h3>
+                <p style="font-size: 1.2em; margin-bottom: 25px; opacity: 0.9;">Use as abas acima para navegar pelo guia completo. Cada seção foi cuidadosamente organizada para ajudar você a aproveitar ao máximo sua viagem!</p>
                 
-                <div class="periodo">
-                    <h4>🌃 Noite (19h-24h)</h4>
-                    <ul>
-                        <li>Centro Histórico - <strong>Mercado Público</strong> - Tel: (48) 3225-8464</li>
-                        <li>Jantar no <strong>Le Tuá</strong> - alta gastronomia francesa - Tel: (48) 3222-2588</li>
-                        <li>🍸 Drinks no <strong>The Roof</strong> (Hotel Majestic) - vista panorâmica</li>
-                    </ul>
+                <div class="quick-links">
+                    <div class="quick-link" onclick="openTab(event, 'praias')">
+                        <div class="quick-link-icon">🏖️</div>
+                        <div class="quick-link-title">Explorar Praias</div>
+                    </div>
+                    <div class="quick-link" onclick="openTab(event, 'restaurantes')">
+                        <div class="quick-link-icon">🍽️</div>
+                        <div class="quick-link-title">Ver Restaurantes</div>
+                    </div>
+                    <div class="quick-link" onclick="openTab(event, 'eventos')">
+                        <div class="quick-link-icon">🎉</div>
+                        <div class="quick-link-title">Eventos Especiais</div>
+                    </div>
+                    <div class="quick-link" onclick="openTab(event, 'dicas')">
+                        <div class="quick-link-icon">💡</div>
+                        <div class="quick-link-title">Dicas Práticas</div>
+                    </div>
                 </div>
             </div>
         </div>
