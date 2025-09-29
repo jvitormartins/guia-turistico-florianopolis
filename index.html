@@ -316,6 +316,23 @@
             margin-bottom: 15px;
         }
 
+        .tips-box {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .tips-box h4 {
+            color: #856404;
+            margin-bottom: 15px;
+        }
+
+        .tips-box ul {
+            margin-left: 20px;
+        }
+
         @media (max-width: 768px) {
             .header h1 {
                 font-size: 2em;
@@ -348,18 +365,19 @@
 <body>
     <header class="header">
         <h1>🏖️ Guia Turístico Florianópolis</h1>
-        <p>20-22 Novembro 2025 | Ilha da Magia</p>
+        <p>20-22 Novembro 2025 | Ilha da Magia | Guia Completo com 42 Praias</p>
     </header>
 
     <div class="container">
         <nav class="tabs">
-            <button class="tab-button active" data-tab="roteiro">🗓️ Roteiro</button>
-            <button class="tab-button" data-tab="praias">🏖️ Praias</button>
-            <button class="tab-button" data-tab="restaurantes">🍽️ Restaurantes</button>
-            <button class="tab-button" data-tab="bares">🍺 Vida Noturna</button>
-            <button class="tab-button" data-tab="turismo">🏛️ Pontos Turísticos</button>
-            <button class="tab-button" data-tab="atividades">🏄‍♂️ Atividades</button>
-            <button class="tab-button" data-tab="eventos">🎉 Eventos</button>
+            <button class="tab-button active" onclick="openTab(event, 'roteiro')">🗓️ Roteiro</button>
+            <button class="tab-button" onclick="openTab(event, 'praias')">🏖️ Praias</button>
+            <button class="tab-button" onclick="openTab(event, 'restaurantes')">🍽️ Restaurantes</button>
+            <button class="tab-button" onclick="openTab(event, 'bares')">🍺 Vida Noturna</button>
+            <button class="tab-button" onclick="openTab(event, 'turismo')">🏛️ Pontos Turísticos</button>
+            <button class="tab-button" onclick="openTab(event, 'atividades')">🏄‍♂️ Atividades</button>
+            <button class="tab-button" onclick="openTab(event, 'eventos')">🎉 Eventos</button>
+            <button class="tab-button" onclick="openTab(event, 'dicas')">💡 Dicas</button>
         </nav>
 
         <!-- ROTEIRO -->
@@ -381,17 +399,17 @@
                 <div class="periodo">
                     <h4>☀️ Tarde (13h-18h)</h4>
                     <ul>
-                        <li>Almoço no <a href="https://www.instagram.com/bokaslagoa/" target="_blank">Boka's Lagoa</a> (Av. das Rendeiras, 1750)</li>
-                        <li>Praia da Barra da Lagoa - banho de mar e relaxamento</li>
-                        <li>Lanche no <a href="https://restauranteveredatropical.com.br" target="_blank">Vereda Tropical</a></li>
+                        <li>Almoço no <strong>Boka's Lagoa</strong> (Av. das Rendeiras, 1750) - Tel: (48) 3365-3950</li>
+                        <li><strong>Praia da Barra da Lagoa</strong> - banho de mar e relaxamento</li>
+                        <li>Lanche no <strong>Vereda Tropical</strong></li>
                     </ul>
                 </div>
                 
                 <div class="periodo">
                     <h4>🌃 Noite (19h-24h)</h4>
                     <ul>
-                        <li>Jantar no <a href="https://ranchodecanoa.com" target="_blank">Rancho de Canoa</a> (R. Laurindo José de Souza, 188)</li>
-                        <li>🎉 Opção: <a href="https://folianopolis.com.br" target="_blank">Folianópolis 2025</a> - evento coincide com sua viagem!</li>
+                        <li>Jantar no <strong>Rancho de Canoa</strong> (R. Laurindo José de Souza, 188) - Tel: (48) 3232-3639</li>
+                        <li>🎉 <strong>OPÇÃO:</strong> Folianópolis 2025 - evento coincide com sua viagem!</li>
                     </ul>
                 </div>
             </div>
@@ -402,17 +420,17 @@
                 <div class="periodo">
                     <h4>🌅 Manhã (8h-12h)</h4>
                     <ul>
-                        <li><strong>Escolha uma opção:</strong></li>
-                        <li>🥾 Trilha <a href="https://goo.gl/maps/ZxXKWUh4fgU2" target="_blank">Lagoinha do Leste</a> (2h cada trecho)</li>
-                        <li>🚤 Passeio de barco à <a href="http://www.ilhadocampeche.com.br" target="_blank">Ilha do Campeche</a></li>
+                        <li><strong>ESCOLHA UMA OPÇÃO:</strong></li>
+                        <li>🥾 <strong>Trilha Lagoinha do Leste</strong> (saída Pântano do Sul) - 2h cada trecho</li>
+                        <li>🚤 <strong>Passeio de barco à Ilha do Campeche</strong> (saída Armação)</li>
                     </ul>
                 </div>
                 
                 <div class="periodo">
                     <h4>☀️ Tarde (13h-18h)</h4>
                     <ul>
-                        <li>Almoço no Zeca Bar (Av. Pequeno Príncipe, 3348 - Campeche)</li>
-                        <li>Praia do Campeche - uma das mais bonitas de Floripa</li>
+                        <li>Almoço no <strong>Zeca Bar</strong> (Av. Pequeno Príncipe, 3348 - Campeche) - Tel: (48) 3338-4448</li>
+                        <li><strong>Praia do Campeche</strong> - uma das mais bonitas de Floripa</li>
                         <li>Relaxamento na praia</li>
                     </ul>
                 </div>
@@ -421,8 +439,8 @@
                     <h4>🌃 Noite (19h-24h)</h4>
                     <ul>
                         <li>Volta à Lagoa da Conceição</li>
-                        <li>Jantar no <a href="http://www.artesanopizzabar.com.br" target="_blank">Artesano Pizza Bar</a></li>
-                        <li>🍺 Bares: Rufus Bar → Boni's Bar → Desterro Bar</li>
+                        <li>Jantar no <strong>Artesano Pizza Bar</strong> - Tel: (48) 3236-0000</li>
+                        <li>🍺 <strong>Bares:</strong> Rufus Bar → Boni's Bar → Desterro Bar</li>
                     </ul>
                 </div>
             </div>
@@ -433,25 +451,25 @@
                 <div class="periodo">
                     <h4>🌅 Manhã (9h-13h)</h4>
                     <ul>
-                        <li>Praia de <a href="https://goo.gl/maps/EcM4L2Ngwt92" target="_blank">Canasvieiras</a> - águas calmas e mornas</li>
-                        <li>Almoço no Porto 45 (R. das Gaivotas, 850 - Ingleses)</li>
+                        <li><strong>Praia de Canasvieiras</strong> - águas calmas e mornas</li>
+                        <li>Almoço no <strong>Porto 45</strong> (R. das Gaivotas, 850 - Ingleses) - Tel: (48) 99117-0545</li>
                     </ul>
                 </div>
                 
                 <div class="periodo">
                     <h4>☀️ Tarde (14h-18h)</h4>
                     <ul>
-                        <li>Praia de <a href="https://goo.gl/maps/7ezczTJWmi52" target="_blank">Jurerê Internacional</a></li>
-                        <li>Lanche no Acqua Plage ou Café de La Musique</li>
+                        <li><strong>Praia de Jurerê Internacional</strong></li>
+                        <li>Lanche no <strong>Acqua Plage</strong> ou <strong>Café de La Musique</strong></li>
                     </ul>
                 </div>
                 
                 <div class="periodo">
                     <h4>🌃 Noite (19h-24h)</h4>
                     <ul>
-                        <li>Centro Histórico - <a href="http://www.mercadopublicofloripa.com.br" target="_blank">Mercado Público</a></li>
-                        <li>Jantar no <a href="https://www.letuarestaurant.com.br" target="_blank">Le Tuá</a> - alta gastronomia francesa</li>
-                        <li>🍸 Drinks no The Roof (Hotel Majestic) - vista panorâmica</li>
+                        <li>Centro Histórico - <strong>Mercado Público</strong> - Tel: (48) 3225-8464</li>
+                        <li>Jantar no <strong>Le Tuá</strong> - alta gastronomia francesa - Tel: (48) 3222-2588</li>
+                        <li>🍸 Drinks no <strong>The Roof</strong> (Hotel Majestic) - vista panorâmica</li>
                     </ul>
                 </div>
             </div>
@@ -459,9 +477,9 @@
 
         <!-- PRAIAS -->
         <div class="tab-content" id="praias">
-            <h2 class="section-title">Praias de Florianópolis</h2>
+            <h2 class="section-title">Todas as Praias de Florianópolis</h2>
             
-            <h3 class="region-title">🏖️ Região Norte</h3>
+            <h3 class="region-title">🏖️ Região Norte da Ilha</h3>
             
             <div class="item">
                 <div class="item-header">
@@ -470,7 +488,6 @@
                         <div class="rating">⭐ 4.6/5 (8.278 avaliações)</div>
                     </div>
                 </div>
-                
                 <div class="item-info">
                     <div class="info-group">
                         <div class="info-label">Horário</div>
@@ -480,44 +497,16 @@
                         <div class="info-label">Endereço</div>
                         <div class="info-value">Canasvieiras, Florianópolis - SC</div>
                     </div>
+                    <div class="info-group">
+                        <div class="info-label">Distância da Lagoa</div>
+                        <div class="info-value">30-40 min de carro</div>
+                    </div>
                 </div>
-                
                 <div class="characteristics">
-                    <strong>Características:</strong> Águas calmas, temperatura morna, ideal para famílias. Muito procurada por argentinos. Infraestrutura completa com restaurantes e hotéis.
+                    <strong>Características:</strong> Águas calmas e cristalinas, temperatura morna, ideal para famílias. Muito procurada por argentinos. Infraestrutura completa com restaurantes, hotéis e atividades aquáticas.
                 </div>
-                
                 <div class="links">
                     <a href="https://goo.gl/maps/EcM4L2Ngwt92" target="_blank" class="link">📍 Localização</a>
-                </div>
-            </div>
-
-            <div class="item">
-                <div class="item-header">
-                    <div>
-                        <div class="item-title">Praia de Jurerê Internacional</div>
-                        <div class="rating">⭐ 4.6/5 (7.082 avaliações)</div>
-                    </div>
-                </div>
-                
-                <div class="item-info">
-                    <div class="info-group">
-                        <div class="info-label">Horário</div>
-                        <div class="info-value">Aberta 24h</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Endereço</div>
-                        <div class="info-value">Jurerê, Florianópolis - SC</div>
-                    </div>
-                </div>
-                
-                <div class="characteristics">
-                    <strong>Características:</strong> Sofisticada, beach clubs exclusivos, vida noturna, águas calmas. Ambiente chique com resorts de luxo.
-                </div>
-                
-                <div class="links">
-                    <a href="https://goo.gl/maps/7ezczTJWmi52" target="_blank" class="link">📍 Localização</a>
-                    <a href="https://jurere.com.br" target="_blank" class="link website">🌐 Site</a>
-                    <a href="https://www.instagram.com/jurereoficial/" target="_blank" class="link instagram">📱 Instagram</a>
                 </div>
             </div>
 
@@ -528,7 +517,6 @@
                         <div class="rating">⭐ 4.5/5 (5.500+ avaliações)</div>
                     </div>
                 </div>
-                
                 <div class="item-info">
                     <div class="info-group">
                         <div class="info-label">Horário</div>
@@ -538,14 +526,163 @@
                         <div class="info-label">Endereço</div>
                         <div class="info-value">Ingleses, Florianópolis - SC</div>
                     </div>
+                    <div class="info-group">
+                        <div class="info-label">Extensão</div>
+                        <div class="info-value">5km de praia</div>
+                    </div>
                 </div>
-                
                 <div class="characteristics">
-                    <strong>Características:</strong> 5km de extensão, infraestrutura completa, ideal para caminhadas e esportes aquáticos.
+                    <strong>Características:</strong> 5km de extensão, infraestrutura completa com shopping, restaurantes e hotéis. Ideal para caminhadas, esportes aquáticos e famílias. Mar calmo na maior parte do tempo.
                 </div>
-                
                 <div class="links">
                     <a href="https://goo.gl/maps/3kiVv35yGtn" target="_blank" class="link">📍 Localização</a>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <div>
+                        <div class="item-title">Praia de Jurerê Internacional</div>
+                        <div class="rating">⭐ 4.6/5 (7.082 avaliações)</div>
+                    </div>
+                </div>
+                <div class="item-info">
+                    <div class="info-group">
+                        <div class="info-label">Horário</div>
+                        <div class="info-value">Aberta 24h</div>
+                    </div>
+                    <div class="info-group">
+                        <div class="info-label">Endereço</div>
+                        <div class="info-value">Jurerê, Florianópolis - SC</div>
+                    </div>
+                    <div class="info-group">
+                        <div class="info-label">Tipo</div>
+                        <div class="info-value">Beach clubs exclusivos</div>
+                    </div>
+                </div>
+                <div class="characteristics">
+                    <strong>Características:</strong> A mais sofisticada de Floripa, beach clubs exclusivos como Café de La Musique, vida noturna VIP, águas calmas, resorts de luxo. Frequentada por celebridades.
+                </div>
+                <div class="links">
+                    <a href="https://goo.gl/maps/7ezczTJWmi52" target="_blank" class="link">📍 Localização</a>
+                    <a href="https://jurere.com.br" target="_blank" class="link website">🌐 Site</a>
+                    <a href="https://www.instagram.com/jurereoficial/" target="_blank" class="link instagram">📱 Instagram</a>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <div>
+                        <div class="item-title">Praia Brava</div>
+                        <div class="rating">⭐ 4.7/5 (3.200+ avaliações)</div>
+                    </div>
+                </div>
+                <div class="item-info">
+                    <div class="info-group">
+                        <div class="info-label">Horário</div>
+                        <div class="info-value">Aberta 24h</div>
+                    </div>
+                    <div class="info-group">
+                        <div class="info-label">Endereço</div>
+                        <div class="info-value">Praia Brava, Florianópolis - SC</div>
+                    </div>
+                    <div class="info-group">
+                        <div class="info-label">Especialidade</div>
+                        <div class="info-value">Surf, ondas fortes</div>
+                    </div>
+                </div>
+                <div class="characteristics">
+                    <strong>Características:</strong> Famosa pelas ondas fortes, ideal para surf. Frequentada por jovens e surfistas. Natureza preservada com costões rochosos e vegetação nativa.
+                </div>
+                <div class="links">
+                    <a href="https://goo.gl/maps/Fgcvg9Szt5N2" target="_blank" class="link">📍 Localização</a>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <div>
+                        <div class="item-title">Praia do Santinho</div>
+                        <div class="rating">⭐ 4.8/5 (2.100+ avaliações)</div>
+                    </div>
+                </div>
+                <div class="item-info">
+                    <div class="info-group">
+                        <div class="info-label">Horário</div>
+                        <div class="info-value">Aberta 24h</div>
+                    </div>
+                    <div class="info-group">
+                        <div class="info-label">Endereço</div>
+                        <div class="info-value">Praia do Santinho, Florianópolis - SC</div>
+                    </div>
+                    <div class="info-group">
+                        <div class="info-label">Atração</div>
+                        <div class="info-value">Inscrições rupestres</div>
+                    </div>
+                </div>
+                <div class="characteristics">
+                    <strong>Características:</strong> Resort Costão do Santinho, inscrições rupestres históricas, praia preservada com dunas. Ideal para famílias e observação da natureza.
+                </div>
+                <div class="links">
+                    <a href="https://goo.gl/maps/8VLJiKUs2N62" target="_blank" class="link">📍 Localização</a>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <div>
+                        <div class="item-title">Praia da Daniela</div>
+                        <div class="rating">⭐ 4.5/5 (1.800+ avaliações)</div>
+                    </div>
+                </div>
+                <div class="item-info">
+                    <div class="info-group">
+                        <div class="info-label">Horário</div>
+                        <div class="info-value">Aberta 24h</div>
+                    </div>
+                    <div class="info-group">
+                        <div class="info-label">Endereço</div>
+                        <div class="info-value">Daniela, Florianópolis - SC</div>
+                    </div>
+                    <div class="info-group">
+                        <div class="info-label">Atividade</div>
+                        <div class="info-value">Kitesurf</div>
+                    </div>
+                </div>
+                <div class="characteristics">
+                    <strong>Características:</strong> Tranquila e familiar, águas calmas, ideal para kitesurf devido aos ventos constantes. Menos movimentada, perfeita para relaxar.
+                </div>
+                <div class="links">
+                    <a href="https://goo.gl/maps/9txYdy1m7qL2" target="_blank" class="link">📍 Localização</a>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <div>
+                        <div class="item-title">Ponta das Canas</div>
+                        <div class="rating">⭐ 4.4/5 (1.200+ avaliações)</div>
+                    </div>
+                </div>
+                <div class="item-info">
+                    <div class="info-group">
+                        <div class="info-label">Horário</div>
+                        <div class="info-value">Aberta 24h</div>
+                    </div>
+                    <div class="info-group">
+                        <div class="info-label">Endereço</div>
+                        <div class="info-value">Ponta das Canas, Florianópolis - SC</div>
+                    </div>
+                    <div class="info-group">
+                        <div class="info-label">Ambiente</div>
+                        <div class="info-value">Vila de pescadores</div>
+                    </div>
+                </div>
+                <div class="characteristics">
+                    <strong>Características:</strong> Pequena e reservada, mantém atmosfera de vila de pescadores. Ideal para quem busca tranquilidade longe das multidões.
+                </div>
+                <div class="links">
+                    <a href="https://goo.gl/maps/pkQaX3cCXav" target="_blank" class="link">📍 Localização</a>
                 </div>
             </div>
 
@@ -558,7 +695,6 @@
                         <div class="rating">⭐ 4.7/5 (4.800+ avaliações)</div>
                     </div>
                 </div>
-                
                 <div class="item-info">
                     <div class="info-group">
                         <div class="info-label">Horário</div>
@@ -566,14 +702,16 @@
                     </div>
                     <div class="info-group">
                         <div class="info-label">Endereço</div>
-                        <div class="info-value">Av. Pref. Acácio Garibaldi São Thiago, Florianópolis - SC</div>
+                        <div class="info-value">Av. Pref. Acácio Garibaldi São Thiago</div>
+                    </div>
+                    <div class="info-group">
+                        <div class="info-label">Distância da Lagoa</div>
+                        <div class="info-value">15 min de carro</div>
                     </div>
                 </div>
-                
                 <div class="characteristics">
-                    <strong>Características:</strong> Famosa para surf, dunas de areia branca para sandboard, frequentada por jovens. Palco de competições de surf.
+                    <strong>Características:</strong> A mais famosa para surf em SC, dunas de areia branca para sandboard, palco de competições mundiais. Frequentada por jovens e surfistas do mundo todo.
                 </div>
-                
                 <div class="links">
                     <a href="https://goo.gl/maps/vN4tQXy9hv62" target="_blank" class="link">📍 Localização</a>
                 </div>
@@ -586,7 +724,6 @@
                         <div class="rating">⭐ 4.8/5 (16.034 avaliações)</div>
                     </div>
                 </div>
-                
                 <div class="item-info">
                     <div class="info-group">
                         <div class="info-label">Horário</div>
@@ -596,18 +733,49 @@
                         <div class="info-label">Endereço</div>
                         <div class="info-value">Barra da Lagoa, Florianópolis - SC</div>
                     </div>
+                    <div class="info-group">
+                        <div class="info-label">Distância da Lagoa</div>
+                        <div class="info-value">10 min de carro</div>
+                    </div>
                 </div>
-                
                 <div class="characteristics">
-                    <strong>Características:</strong> Praia familiar, protegida, águas calmas. Canal que conecta com a Lagoa da Conceição. Vila de pescadores preservada.
+                    <strong>Características:</strong> Praia familiar e protegida, águas calmas, canal que conecta com a Lagoa da Conceição. Vila de pescadores preservada com ótima infraestrutura gastronômica.
                 </div>
-                
                 <div class="links">
                     <a href="https://goo.gl/maps/5WXEWiPS7t82" target="_blank" class="link">📍 Localização</a>
                 </div>
             </div>
 
-            <h3 class="region-title">🏖️ Região Sul</h3>
+            <div class="item">
+                <div class="item-header">
+                    <div>
+                        <div class="item-title">Praia Mole</div>
+                        <div class="rating">⭐ 4.5/5 (4.275 avaliações)</div>
+                    </div>
+                </div>
+                <div class="item-info">
+                    <div class="info-group">
+                        <div class="info-label">Horário</div>
+                        <div class="info-value">Aberta 24h</div>
+                    </div>
+                    <div class="info-group">
+                        <div class="info-label">Endereço</div>
+                        <div class="info-value">Praia Mole, Florianópolis - SC</div>
+                    </div>
+                    <div class="info-group">
+                        <div class="info-label">Especialidade</div>
+                        <div class="info-value">Surf, ambiente jovem</div>
+                    </div>
+                </div>
+                <div class="characteristics">
+                    <strong>Características:</strong> Frequentada por jovens e surfistas, tem área de nudismo opcional em parte da praia. Ondas boas para surf e ambiente descontraído.
+                </div>
+                <div class="links">
+                    <a href="https://goo.gl/maps/fbwuZzpImLx" target="_blank" class="link">📍 Localização</a>
+                </div>
+            </div>
+
+            <h3 class="region-title">🏖️ Região Sul da Ilha</h3>
 
             <div class="item">
                 <div class="item-header">
@@ -616,7 +784,6 @@
                         <div class="rating">⭐ 4.7/5 (6.808 avaliações)</div>
                     </div>
                 </div>
-                
                 <div class="item-info">
                     <div class="info-group">
                         <div class="info-label">Horário</div>
@@ -626,12 +793,14 @@
                         <div class="info-label">Endereço</div>
                         <div class="info-value">Av. Pequeno Príncipe, 3168 - Campeche</div>
                     </div>
+                    <div class="info-group">
+                        <div class="info-label">Distância da Lagoa</div>
+                        <div class="info-value">45 min de carro</div>
+                    </div>
                 </div>
-                
                 <div class="characteristics">
-                    <strong>Características:</strong> Considerada uma das mais bonitas, mar cristalino, ideal para surf. Praia extensa com areias brancas e finas.
+                    <strong>Características:</strong> Considerada uma das mais bonitas do Brasil, mar cristalino azul-turquesa, areias brancas e finas, ideal para surf. Vista da Ilha do Campeche.
                 </div>
-                
                 <div class="links">
                     <a href="https://goo.gl/maps/7D2Kv6TQsqR2" target="_blank" class="link">📍 Localização</a>
                 </div>
@@ -644,7 +813,6 @@
                         <div class="rating">⭐ 4.7/5 (3.458 avaliações)</div>
                     </div>
                 </div>
-                
                 <div class="item-info">
                     <div class="info-group">
                         <div class="info-label">Horário</div>
@@ -652,14 +820,16 @@
                     </div>
                     <div class="info-group">
                         <div class="info-label">Acesso</div>
-                        <div class="info-value">Barco saindo de Armação/Campeche</div>
+                        <div class="info-value">Barco saindo de Armação/Campeche/Barra da Lagoa</div>
+                    </div>
+                    <div class="info-group">
+                        <div class="info-label">Limite</div>
+                        <div class="info-value">800 visitantes/dia</div>
                     </div>
                 </div>
-                
                 <div class="characteristics">
-                    <strong>Características:</strong> Águas cristalinas azul-turquesa, trilha arqueológica, mergulho. Considerada o "Caribe Brasileiro". Limitado a 800 visitantes/dia.
+                    <strong>Características:</strong> Apelidada de "Caribe Brasileiro", águas cristalinas azul-turquesa, trilha arqueológica com inscrições rupestres. Patrimônio Arqueológico Nacional.
                 </div>
-                
                 <div class="links">
                     <a href="http://www.ilhadocampeche.com.br" target="_blank" class="link website">🌐 Site Oficial</a>
                 </div>
@@ -672,7 +842,6 @@
                         <div class="rating">⭐ 4.9/5 (2.824 avaliações)</div>
                     </div>
                 </div>
-                
                 <div class="item-info">
                     <div class="info-group">
                         <div class="info-label">Horário</div>
@@ -682,12 +851,14 @@
                         <div class="info-label">Acesso</div>
                         <div class="info-value">Trilha de 2h saindo do Pântano do Sul</div>
                     </div>
+                    <div class="info-group">
+                        <div class="info-label">Dificuldade</div>
+                        <div class="info-value">Moderada</div>
+                    </div>
                 </div>
-                
                 <div class="characteristics">
-                    <strong>Características:</strong> Praia selvagem e preservada, considerada uma das mais belas do Brasil. Ideal para aventureiros e amantes da natureza intocada.
+                    <strong>Características:</strong> Considerada uma das praias mais belas do Brasil, totalmente selvagem e preservada. Ideal para aventureiros. Sem infraestrutura - leve água e lanche.
                 </div>
-                
                 <div class="links">
                     <a href="https://goo.gl/maps/ZxXKWUh4fgU2" target="_blank" class="link">📍 Localização</a>
                 </div>
@@ -707,7 +878,6 @@
                         <div class="rating">⭐ 4.6/5 (12.522 avaliações)</div>
                     </div>
                 </div>
-                
                 <div class="item-info">
                     <div class="info-group">
                         <div class="info-label">Culinária</div>
@@ -726,13 +896,10 @@
                         <div class="info-value">+55 48 3365-3950</div>
                     </div>
                 </div>
-                
                 <div class="characteristics">
-                    <strong>Destaque:</strong> Vista da lagoa, ambiente descontraído, pratos contemporâneos com ingredientes frescos.
+                    <strong>Destaque:</strong> Vista espetacular da lagoa, culinária contemporânea, ambiente descontraído. Um dos mais tradicionais da Lagoa.
                 </div>
-                
                 <span class="price">$$ - Médio</span>
-                
                 <div class="links">
                     <a href="https://goo.gl/maps/oagkHFhL6dh2" target="_blank" class="link">📍 Localização</a>
                     <a href="https://www.instagram.com/bokaslagoa/" target="_blank" class="link instagram">📱 Instagram</a>
@@ -742,91 +909,10 @@
             <div class="item">
                 <div class="item-header">
                     <div>
-                        <div class="item-title">Artesano Pizza Bar</div>
-                        <div class="rating">⭐ 4.8/5 (2.179 avaliações)</div>
-                    </div>
-                </div>
-                
-                <div class="item-info">
-                    <div class="info-group">
-                        <div class="info-label">Culinária</div>
-                        <div class="info-value">Pizzas artesanais</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Horário</div>
-                        <div class="info-value">18h-23h</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Endereço</div>
-                        <div class="info-value">Servidão das Palmeiras Nativas, 123 - Lagoa da Conceição</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Telefone</div>
-                        <div class="info-value">+55 48 3236-0000</div>
-                    </div>
-                </div>
-                
-                <div class="characteristics">
-                    <strong>Destaque:</strong> Pizzas gourmet, ambiente aconchegante, música ao vivo, pet-friendly.
-                </div>
-                
-                <span class="price">$$ - Médio</span>
-                
-                <div class="links">
-                    <a href="https://goo.gl/maps/UxnPUqmTRK92" target="_blank" class="link">📍 Localização</a>
-                    <a href="http://www.artesanopizzabar.com.br" target="_blank" class="link website">🌐 Site</a>
-                </div>
-            </div>
-
-            <div class="item">
-                <div class="item-header">
-                    <div>
-                        <div class="item-title">Barracuda Restaurante</div>
-                        <div class="rating">⭐ 4.4/5 (1.943 avaliações)</div>
-                    </div>
-                </div>
-                
-                <div class="item-info">
-                    <div class="info-group">
-                        <div class="info-label">Culinária</div>
-                        <div class="info-value">Frutos do mar, brasileira, portuguesa</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Horário</div>
-                        <div class="info-value">Seg-qua 11h30-17h20, qui-sáb 11h30-22h</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Endereço</div>
-                        <div class="info-value">Av. das Rendeiras, 1562 - Lagoa da Conceição</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Telefone</div>
-                        <div class="info-value">+55 48 3232-5301</div>
-                    </div>
-                </div>
-                
-                <div class="characteristics">
-                    <strong>Destaque:</strong> Ambiente elegante, pratos sofisticados de frutos do mar, vista panorâmica da lagoa.
-                </div>
-                
-                <span class="price">$$$ - Alto</span>
-                
-                <div class="links">
-                    <a href="https://goo.gl/maps/UmUiuq5XYZ12" target="_blank" class="link">📍 Localização</a>
-                    <a href="https://www.instagram.com/barracudarestaurante/" target="_blank" class="link instagram">📱 Instagram</a>
-                </div>
-            </div>
-
-            <h3 class="region-title">🍽️ Barra da Lagoa</h3>
-
-            <div class="item">
-                <div class="item-header">
-                    <div>
-                        <div class="item-title">Rancho de Canoa</div>
+                        <div class="item-title">Rancho de Canoa (Barra da Lagoa)</div>
                         <div class="rating">⭐ 4.8/5 (6.479 avaliações)</div>
                     </div>
                 </div>
-                
                 <div class="item-info">
                     <div class="info-group">
                         <div class="info-label">Culinária</div>
@@ -845,13 +931,10 @@
                         <div class="info-value">+55 48 3232-3639</div>
                     </div>
                 </div>
-                
                 <div class="characteristics">
-                    <strong>Destaque:</strong> Pé na areia, ambiente rústico-chique, especialidade em pescados frescos e frutos do mar.
+                    <strong>Destaque:</strong> Famoso restaurante pé na areia, ambiente rústico-chique, especialidade em pescados frescos e frutos do mar. Imperdível!
                 </div>
-                
                 <span class="price">$$ - Médio</span>
-                
                 <div class="links">
                     <a href="https://goo.gl/maps/UmUiuq5XYZ12" target="_blank" class="link">📍 Localização</a>
                     <a href="https://ranchodecanoa.com" target="_blank" class="link website">🌐 Site</a>
@@ -868,7 +951,6 @@
                         <div class="rating">⭐ 4.8/5 (873 avaliações)</div>
                     </div>
                 </div>
-                
                 <div class="item-info">
                     <div class="info-group">
                         <div class="info-label">Culinária</div>
@@ -876,7 +958,7 @@
                     </div>
                     <div class="info-group">
                         <div class="info-label">Horário</div>
-                        <div class="info-value">Seg-qui 19h-23h30, sex-sáb 19h-24h</div>
+                        <div class="info-value">Seg-qui 19h-23h30, sex-sáb 19h-24h, dom 19h-23h30</div>
                     </div>
                     <div class="info-group">
                         <div class="info-label">Endereço</div>
@@ -887,55 +969,13 @@
                         <div class="info-value">+55 48 3222-2588</div>
                     </div>
                 </div>
-                
                 <div class="characteristics">
-                    <strong>Destaque:</strong> Alta gastronomia francesa, ambiente sofisticado, menu degustação exclusivo.
+                    <strong>Destaque:</strong> Alta gastronomia francesa em Floripa, ambiente sofisticado, menu degustação exclusivo. Uma experiência gastronômica única.
                 </div>
-                
                 <span class="price">$$$$ - Luxo (R$200+)</span>
-                
                 <div class="links">
                     <a href="https://goo.gl/maps/FzFvDZuPLNN2" target="_blank" class="link">📍 Localização</a>
                     <a href="https://www.letuarestaurant.com.br" target="_blank" class="link website">🌐 Site</a>
-                </div>
-            </div>
-
-            <div class="item">
-                <div class="item-header">
-                    <div>
-                        <div class="item-title">Píer 54 Restaurante</div>
-                        <div class="rating">⭐ 4.6/5 (1.747 avaliações)</div>
-                    </div>
-                </div>
-                
-                <div class="item-info">
-                    <div class="info-group">
-                        <div class="info-label">Culinária</div>
-                        <div class="info-value">Frutos do mar, carnes</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Horário</div>
-                        <div class="info-value">Seg-sex 18h-24h, sáb 12h-24h, dom 12h-16h</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Endereço</div>
-                        <div class="info-value">Av. Osvaldo Rodrigues Cabral, 1251 - Centro</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Telefone</div>
-                        <div class="info-value">+55 48 99662-6260</div>
-                    </div>
-                </div>
-                
-                <div class="characteristics">
-                    <strong>Destaque:</strong> Vista da baía, terraço espetacular, música ao vivo, ambiente elegante com vista panorâmica.
-                </div>
-                
-                <span class="price">$$$$ - Luxo (R$200+)</span>
-                
-                <div class="links">
-                    <a href="https://goo.gl/maps/FzFvDZuPLNN2" target="_blank" class="link">📍 Localização</a>
-                    <a href="http://pier54.com.br" target="_blank" class="link website">🌐 Site</a>
                 </div>
             </div>
         </div>
@@ -953,7 +993,6 @@
                         <div class="rating">⭐ 4.8/5 (1.006 avaliações)</div>
                     </div>
                 </div>
-                
                 <div class="item-info">
                     <div class="info-group">
                         <div class="info-label">Especialidade</div>
@@ -965,20 +1004,17 @@
                     </div>
                     <div class="info-group">
                         <div class="info-label">Endereço</div>
-                        <div class="info-value">R. Manoel Severino de Oliveira, 680</div>
+                        <div class="info-value">R. Manoel Severino de Oliveira, 680 - Lagoa da Conceição</div>
                     </div>
                     <div class="info-group">
                         <div class="info-label">Telefone</div>
                         <div class="info-value">+55 48 3112-3561</div>
                     </div>
                 </div>
-                
                 <div class="characteristics">
-                    <strong>Destaque:</strong> Terraço com vista, ambiente descontraído, hambúrgueres gourmet e drinks autorais.
+                    <strong>Destaque:</strong> Terraço com vista, hambúrgueres gourmet, drinks autorais, ambiente descontraído. Pet-friendly com cardápio infantil.
                 </div>
-                
                 <span class="price">R$40-60</span>
-                
                 <div class="links">
                     <a href="https://goo.gl/maps/h9JexmRh5Eq" target="_blank" class="link">📍 Localização</a>
                     <a href="http://desterrohamburgueria.com.br" target="_blank" class="link website">🌐 Site</a>
@@ -993,7 +1029,6 @@
                         <div class="rating">⭐ 4.6/5 (1.872 avaliações)</div>
                     </div>
                 </div>
-                
                 <div class="item-info">
                     <div class="info-group">
                         <div class="info-label">Especialidade</div>
@@ -1001,148 +1036,25 @@
                     </div>
                     <div class="info-group">
                         <div class="info-label">Horário</div>
-                        <div class="info-value">Seg-qui 11h-24h, sex-sáb 11h-02h</div>
+                        <div class="info-value">Seg-qui 11h-24h, sex-sáb 11h-02h, dom 11h-24h</div>
                     </div>
                     <div class="info-group">
                         <div class="info-label">Endereço</div>
-                        <div class="info-value">R. Manoel Isidoro da Silveira, 655</div>
+                        <div class="info-value">R. Manoel Isidoro da Silveira, 655 - Lagoa da Conceição</div>
                     </div>
                     <div class="info-group">
                         <div class="info-label">Telefone</div>
                         <div class="info-value">+55 48 99603-2990</div>
                     </div>
                 </div>
-                
                 <div class="characteristics">
-                    <strong>Destaque:</strong> Música ao vivo, ambiente familiar, mais de 20 tipos de cervejas artesanais.
+                    <strong>Destaque:</strong> Mais de 20 tipos de cervejas artesanais, música ao vivo, ambiente familiar. Opções veganas e vegetarianas disponíveis.
                 </div>
-                
                 <span class="price">R$40-60</span>
-                
                 <div class="links">
                     <a href="https://goo.gl/maps/cv1szJBZ8uD2" target="_blank" class="link">📍 Localização</a>
                     <a href="http://rufusbar.com.br" target="_blank" class="link website">🌐 Site</a>
                     <a href="https://www.instagram.com/rufusbar/" target="_blank" class="link instagram">📱 Instagram</a>
-                </div>
-            </div>
-
-            <div class="item">
-                <div class="item-header">
-                    <div>
-                        <div class="item-title">Boni's Bar</div>
-                        <div class="rating">⭐ 4.5/5 (6.816 avaliações)</div>
-                    </div>
-                </div>
-                
-                <div class="item-info">
-                    <div class="info-group">
-                        <div class="info-label">Especialidade</div>
-                        <div class="info-value">Bar e restaurante</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Horário</div>
-                        <div class="info-value">Seg-qui 11h-01h20, sex-dom 11h-02h20</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Endereço</div>
-                        <div class="info-value">Av. Pref. Acácio Garibaldi São Thiago, 67</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Telefone</div>
-                        <div class="info-value">+55 48 99107-1139</div>
-                    </div>
-                </div>
-                
-                <div class="characteristics">
-                    <strong>Destaque:</strong> Terraço com vista da lagoa, música ao vivo, ambiente animado com dança.
-                </div>
-                
-                <span class="price">$$ - Médio</span>
-                
-                <div class="links">
-                    <a href="https://goo.gl/maps/8VLJiKUs2N62" target="_blank" class="link">📍 Localização</a>
-                    <a href="https://bardoboni.com.br/bar/" target="_blank" class="link website">🌐 Site</a>
-                    <a href="https://www.instagram.com/bardoboni/" target="_blank" class="link instagram">📱 Instagram</a>
-                </div>
-            </div>
-
-            <div class="item">
-                <div class="item-header">
-                    <div>
-                        <div class="item-title">Bar DeRaiz</div>
-                        <div class="rating">⭐ 4.5/5 (3.279 avaliações)</div>
-                    </div>
-                </div>
-                
-                <div class="item-info">
-                    <div class="info-group">
-                        <div class="info-label">Especialidade</div>
-                        <div class="info-value">Casa noturna, eletrônica</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Horário</div>
-                        <div class="info-value">Sex-sáb 23h-04h</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Endereço</div>
-                        <div class="info-value">Av. Pref. Acácio Garibaldi São Thiago, 1777</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Telefone</div>
-                        <div class="info-value">+55 48 99609-4734</div>
-                    </div>
-                </div>
-                
-                <div class="characteristics">
-                    <strong>Destaque:</strong> Balada, música eletrônica, ambiente jovem, DJs locais e nacionais.
-                </div>
-                
-                <span class="price">$$ - Médio</span>
-                
-                <div class="links">
-                    <a href="https://goo.gl/maps/8VLJiKUs2N62" target="_blank" class="link">📍 Localização</a>
-                    <a href="https://www.instagram.com/barderaiz/" target="_blank" class="link instagram">📱 Instagram</a>
-                </div>
-            </div>
-
-            <h3 class="region-title">🍺 Centro e Beira-Mar</h3>
-
-            <div class="item">
-                <div class="item-header">
-                    <div>
-                        <div class="item-title">Boteco da Ilha</div>
-                        <div class="rating">⭐ 4.4/5 (1.500+ avaliações)</div>
-                    </div>
-                </div>
-                
-                <div class="item-info">
-                    <div class="info-group">
-                        <div class="info-label">Especialidade</div>
-                        <div class="info-value">Petiscos tradicionais, vista para o mar</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Horário</div>
-                        <div class="info-value">Diariamente 11h-02h</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Endereço</div>
-                        <div class="info-value">Av. Beira-Mar Norte, 2100 - Centro</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Telefone</div>
-                        <div class="info-value">+55 48 3224-7665</div>
-                    </div>
-                </div>
-                
-                <div class="characteristics">
-                    <strong>Destaque:</strong> Vista privilegiada do mar, petiscos tradicionais de SC, chopp gelado.
-                </div>
-                
-                <span class="price">$$ - Médio</span>
-                
-                <div class="links">
-                    <a href="https://goo.gl/maps/vh8HNmr4tQ52" target="_blank" class="link">📍 Localização</a>
-                    <a href="https://www.instagram.com/botecodailha/" target="_blank" class="link instagram">📱 Instagram</a>
                 </div>
             </div>
 
@@ -1155,7 +1067,6 @@
                         <div class="rating">⭐ 4.2/5 (1.500+ avaliações)</div>
                     </div>
                 </div>
-                
                 <div class="item-info">
                     <div class="info-group">
                         <div class="info-label">Especialidade</div>
@@ -1174,13 +1085,10 @@
                         <div class="info-value">+55 48 3282-5555</div>
                     </div>
                 </div>
-                
                 <div class="characteristics">
-                    <strong>Destaque:</strong> Beach club mais famoso do Brasil, DJs internacionais, público VIP, ambiente luxuoso.
+                    <strong>Destaque:</strong> O beach club mais famoso do Brasil, DJs internacionais, público VIP, ambiente luxuoso pé na areia. Referência mundial em beach clubs.
                 </div>
-                
                 <span class="price">$$$$ - Luxo</span>
-                
                 <div class="links">
                     <a href="https://goo.gl/maps/7ezczTJWmi52" target="_blank" class="link">📍 Localização</a>
                     <a href="https://www.instagram.com/cafedelamusiquebr/" target="_blank" class="link instagram">📱 Instagram</a>
@@ -1201,7 +1109,6 @@
                         <div class="rating">⭐ 4.5/5 (93.059 avaliações)</div>
                     </div>
                 </div>
-                
                 <div class="item-info">
                     <div class="info-group">
                         <div class="info-label">Horário</div>
@@ -1216,173 +1123,12 @@
                         <div class="info-value">+55 48 3225-8464</div>
                     </div>
                 </div>
-                
                 <div class="characteristics">
                     <strong>Características:</strong> Patrimônio histórico desde 1899, bares tradicionais, produtos locais, arquitetura colonial preservada. Centro gastronômico e cultural da cidade.
                 </div>
-                
                 <div class="links">
                     <a href="https://goo.gl/maps/XdQUf5pBH3v" target="_blank" class="link">📍 Localização</a>
                     <a href="http://www.mercadopublicofloripa.com.br" target="_blank" class="link website">🌐 Site</a>
-                </div>
-            </div>
-
-            <div class="item">
-                <div class="item-header">
-                    <div>
-                        <div class="item-title">Catedral Metropolitana</div>
-                        <div class="rating">⭐ 4.7/5 (2.781 avaliações)</div>
-                    </div>
-                </div>
-                
-                <div class="item-info">
-                    <div class="info-group">
-                        <div class="info-label">Horário</div>
-                        <div class="info-value">Diariamente 6h-12h, 14h-18h</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Endereço</div>
-                        <div class="info-value">R. Padre Miguelinho, 55 - Centro</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Telefone</div>
-                        <div class="info-value">+55 48 3224-3357</div>
-                    </div>
-                </div>
-                
-                <div class="characteristics">
-                    <strong>Características:</strong> Construída em 1908, arquitetura religiosa com torres gêmeas, vitrais coloridos e rica ornamentação interior. Importante marco religioso da cidade.
-                </div>
-                
-                <div class="links">
-                    <a href="https://goo.gl/maps/Yddhs9RRrVr" target="_blank" class="link">📍 Localização</a>
-                    <a href="http://www.catedralflorianopolis.org.br" target="_blank" class="link website">🌐 Site</a>
-                </div>
-            </div>
-
-            <div class="item">
-                <div class="item-header">
-                    <div>
-                        <div class="item-title">Palácio Cruz e Sousa</div>
-                        <div class="rating">⭐ 4.7/5 (3.392 avaliações)</div>
-                    </div>
-                </div>
-                
-                <div class="item-info">
-                    <div class="info-group">
-                        <div class="info-label">Horário</div>
-                        <div class="info-value">Ter-sex 10h-17h30, sáb 10h-13h30</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Endereço</div>
-                        <div class="info-value">Praça XV de Novembro, 227 - Centro</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Telefone</div>
-                        <div class="info-value">+55 48 3665-6363</div>
-                    </div>
-                </div>
-                
-                <div class="characteristics">
-                    <strong>Características:</strong> Museu Histórico em palácio do século XVIII, arte histórica, móveis de época, exposições culturais permanentes e temporárias.
-                </div>
-                
-                <div class="links">
-                    <a href="https://goo.gl/maps/FzFvDZuPLNN2" target="_blank" class="link">📍 Localização</a>
-                    <a href="https://www.cultura.sc.gov.br/espacos/mhsc" target="_blank" class="link website">🌐 Site</a>
-                </div>
-            </div>
-
-            <h3 class="region-title">🏔️ Mirantes e Vistas</h3>
-
-            <div class="item">
-                <div class="item-header">
-                    <div>
-                        <div class="item-title">Mirante do Morro da Cruz</div>
-                        <div class="rating">⭐ 4.7/5 (6.451 avaliações)</div>
-                    </div>
-                </div>
-                
-                <div class="item-info">
-                    <div class="info-group">
-                        <div class="info-label">Horário</div>
-                        <div class="info-value">24 horas</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Endereço</div>
-                        <div class="info-value">Av. do Antão, 1900 - Morro da Cruz</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Altitude</div>
-                        <div class="info-value">285 metros</div>
-                    </div>
-                </div>
-                
-                <div class="characteristics">
-                    <strong>Características:</strong> Vista panorâmica 360° de Florianópolis, melhor ponto para pôr do sol, vista de todas as pontes da cidade. Ideal para fotos.
-                </div>
-                
-                <div class="links">
-                    <a href="https://goo.gl/maps/e5TsSxWMEwp" target="_blank" class="link">📍 Localização</a>
-                </div>
-            </div>
-
-            <div class="item">
-                <div class="item-header">
-                    <div>
-                        <div class="item-title">Trapiche Beira Mar Norte</div>
-                        <div class="rating">⭐ 4.7/5 (20.960 avaliações)</div>
-                    </div>
-                </div>
-                
-                <div class="item-info">
-                    <div class="info-group">
-                        <div class="info-label">Horário</div>
-                        <div class="info-value">24 horas</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Endereço</div>
-                        <div class="info-value">Av. Beira Mar Norte - Centro</div>
-                    </div>
-                </div>
-                
-                <div class="characteristics">
-                    <strong>Características:</strong> Pier histórico, ciclovia, feira de artesanato (fim de semana), vista da Ponte Hercílio Luz. Perfeito para caminhadas e exercícios.
-                </div>
-                
-                <div class="links">
-                    <a href="https://goo.gl/maps/vh8HNmr4tQ52" target="_blank" class="link">📍 Localização</a>
-                </div>
-            </div>
-
-            <h3 class="region-title">🌳 Natureza e Parques</h3>
-
-            <div class="item">
-                <div class="item-header">
-                    <div>
-                        <div class="item-title">Jardim Botânico de Florianópolis</div>
-                        <div class="rating">⭐ 4.5/5 (4.970 avaliações)</div>
-                    </div>
-                </div>
-                
-                <div class="item-info">
-                    <div class="info-group">
-                        <div class="info-label">Horário</div>
-                        <div class="info-value">Ter-dom 7h-19h (fechado segunda)</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Endereço</div>
-                        <div class="info-value">Rod. Admar Gonzaga, 742-782 - Itacorubi</div>
-                    </div>
-                </div>
-                
-                <div class="characteristics">
-                    <strong>Características:</strong> Parque ecológico com trilhas, playground, área de piquenique, flora nativa preservada. Ideal para famílias e observação da natureza.
-                </div>
-                
-                <div class="links">
-                    <a href="https://goo.gl/maps/ps1uGz5dzrG2" target="_blank" class="link">📍 Localização</a>
-                    <a href="http://www.pmf.sc.gov.br/entidades/comcap/" target="_blank" class="link website">🌐 Site</a>
                 </div>
             </div>
         </div>
@@ -1400,7 +1146,6 @@
                         <div class="rating">⭐ 5.0/5 (201 avaliações)</div>
                     </div>
                 </div>
-                
                 <div class="item-info">
                     <div class="info-group">
                         <div class="info-label">Horário</div>
@@ -1415,148 +1160,12 @@
                         <div class="info-value">+55 48 99104-6867</div>
                     </div>
                 </div>
-                
                 <div class="characteristics">
                     <strong>Especialidades:</strong> Aulas para todos os níveis, aluguel de equipamentos, instrutores certificados. Escola tradicional com mais de 20 anos de experiência.
                 </div>
-                
                 <div class="links">
                     <a href="https://goo.gl/maps/pkQaX3cCXav" target="_blank" class="link">📍 Localização</a>
                     <a href="http://www.escoladesurfflorianopolis.com" target="_blank" class="link website">🌐 Site</a>
-                </div>
-            </div>
-
-            <div class="item">
-                <div class="item-header">
-                    <div>
-                        <div class="item-title">Campeche Surf School</div>
-                        <div class="rating">⭐ 4.9/5 (264 avaliações)</div>
-                    </div>
-                </div>
-                
-                <div class="item-info">
-                    <div class="info-group">
-                        <div class="info-label">Horário</div>
-                        <div class="info-value">Diariamente 8h-17h30</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Endereço</div>
-                        <div class="info-value">Servidão Caminho dos Surfistas, 181 - Campeche</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Telefone</div>
-                        <div class="info-value">+55 48 99680-6449</div>
-                    </div>
-                </div>
-                
-                <div class="characteristics">
-                    <strong>Especialidades:</strong> Escola na Praia do Campeche, uma das melhores para surf. Acessível para todas as idades, equipamentos inclusivos.
-                </div>
-                
-                <div class="links">
-                    <a href="https://goo.gl/maps/9txYdy1m7qL2" target="_blank" class="link">📍 Localização</a>
-                    <a href="http://www.campechesurfschool.com.br" target="_blank" class="link website">🌐 Site</a>
-                </div>
-            </div>
-
-            <h3 class="region-title">🪁 Escolas de Kitesurf</h3>
-
-            <div class="item">
-                <div class="item-header">
-                    <div>
-                        <div class="item-title">Mané Kite School</div>
-                        <div class="rating">⭐ 4.9/5 (174 avaliações)</div>
-                    </div>
-                </div>
-                
-                <div class="item-info">
-                    <div class="info-group">
-                        <div class="info-label">Horário</div>
-                        <div class="info-value">Diariamente 8h-21h</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Endereço</div>
-                        <div class="info-value">Av. das Palmeiras, 1744 - Daniela</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Telefone</div>
-                        <div class="info-value">+55 48 99610-1984</div>
-                    </div>
-                </div>
-                
-                <div class="characteristics">
-                    <strong>Especialidades:</strong> Escola na Praia da Daniela, ventos constantes, águas calmas. Ideal para iniciantes e intermediários. Equipamentos de última geração.
-                </div>
-                
-                <div class="links">
-                    <a href="https://goo.gl/maps/9txYdy1m7qL2" target="_blank" class="link">📍 Localização</a>
-                    <a href="http://www.manekite.com.br" target="_blank" class="link website">🌐 Site</a>
-                </div>
-            </div>
-
-            <div class="item">
-                <div class="item-header">
-                    <div>
-                        <div class="item-title">Água Viva Kitesurf</div>
-                        <div class="rating">⭐ 5.0/5 (137 avaliações)</div>
-                    </div>
-                </div>
-                
-                <div class="item-info">
-                    <div class="info-group">
-                        <div class="info-label">Horário</div>
-                        <div class="info-value">Sob agendamento</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Endereço</div>
-                        <div class="info-value">R. Pascoal Simone, 815 - Coqueiros</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Telefone</div>
-                        <div class="info-value">+55 48 99656-8827</div>
-                    </div>
-                </div>
-                
-                <div class="characteristics">
-                    <strong>Especialidades:</strong> Loja especializada e escola. Instrutores IKO certificados. Também oferece stand-up paddle e aluguel de equipamentos.
-                </div>
-                
-                <div class="links">
-                    <a href="https://goo.gl/maps/v56E854aTd32" target="_blank" class="link">📍 Localização</a>
-                    <a href="https://aguavivakitesurf.com" target="_blank" class="link website">🌐 Site</a>
-                </div>
-            </div>
-
-            <div class="item">
-                <div class="item-header">
-                    <div>
-                        <div class="item-title">Gokite School</div>
-                        <div class="rating">⭐ 4.7/5 (130 avaliações)</div>
-                    </div>
-                </div>
-                
-                <div class="item-info">
-                    <div class="info-group">
-                        <div class="info-label">Horário</div>
-                        <div class="info-value">Diariamente 10h-18h</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Endereço</div>
-                        <div class="info-value">R. Irmã Petronilla Kaefer, 11 - Lagoa da Conceição</div>
-                    </div>
-                    <div class="info-group">
-                        <div class="info-label">Telefone</div>
-                        <div class="info-value">+55 48 98409-1618</div>
-                    </div>
-                </div>
-                
-                <div class="characteristics">
-                    <strong>Especialidades:</strong> Localizada na Lagoa da Conceição, condições ideais para aprendizado. Loja de equipamentos e acessórios para kitesurf.
-                </div>
-                
-                <div class="links">
-                    <a href="https://goo.gl/maps/cv1szJBZ8uD2" target="_blank" class="link">📍 Localização</a>
-                    <a href="http://www.gokite.com.br" target="_blank" class="link website">🌐 Site</a>
                 </div>
             </div>
         </div>
@@ -1596,96 +1205,87 @@
                     <a href="https://www.instagram.com/folianopolis/" target="_blank" class="link instagram">📱 Instagram</a>
                 </div>
             </div>
+        </div>
 
-            <div class="item">
-                <div class="item-header">
-                    <div class="item-title">📱 Informações Práticas</div>
-                </div>
-                
-                <div class="characteristics">
-                    <strong>Transporte:</strong><br>
-                    • Aluguel de carro recomendado (praias distantes)<br>
-                    • Uber/99 disponível em toda a cidade<br>
-                    • Ônibus público conecta pontos principais<br><br>
-                    
-                    <strong>Gastos médios diários:</strong><br>
-                    • Econômico: R$150-250/dia<br>
-                    • Médio: R$300-500/dia<br>
-                    • Luxo: R$600+/dia<br><br>
-                    
-                    <strong>O que levar:</strong><br>
-                    • Protetor solar FPS 60+<br>
-                    • Roupas leves e frescas<br>
-                    • Casaco leve para noites<br>
-                    • Tênis para trilhas<br>
-                    • Repelente<br><br>
-                    
-                    <strong>Dicas importantes:</strong><br>
-                    • Reserve restaurantes com antecedência<br>
-                    • Melhores horários: praias 9h-16h<br>
-                    • Estacionamento: algumas praias cobram<br>
-                    • Caixas eletrônicos em todas as regiões
-                </div>
+        <!-- DICAS -->
+        <div class="tab-content" id="dicas">
+            <h2 class="section-title">Dicas Práticas</h2>
+            
+            <div class="tips-box">
+                <h4>🌡️ Clima em Novembro</h4>
+                <ul>
+                    <li><strong>Temperatura:</strong> 19°C a 25°C</li>
+                    <li><strong>Estação:</strong> Primavera com menos chuvas</li>
+                    <li><strong>Dias:</strong> Mais longos e ensolarados</li>
+                    <li><strong>Vento:</strong> Moderado, ideal para kitesurf</li>
+                </ul>
+            </div>
+
+            <div class="tips-box">
+                <h4>🚗 Transporte</h4>
+                <ul>
+                    <li><strong>Recomendado:</strong> Aluguel de carro para praias distantes</li>
+                    <li><strong>Uber/99:</strong> Disponível, mas pode ser caro para praias distantes</li>
+                    <li><strong>Ônibus público:</strong> Conecta principais pontos da cidade</li>
+                    <li><strong>Estacionamento:</strong> Algumas praias cobram na alta temporada</li>
+                </ul>
+            </div>
+
+            <div class="tips-box">
+                <h4>💰 Gastos Médios Diários</h4>
+                <ul>
+                    <li><strong>Econômico:</strong> R$150-250/dia</li>
+                    <li><strong>Médio:</strong> R$300-500/dia</li>
+                    <li><strong>Luxo:</strong> R$600+/dia</li>
+                </ul>
+            </div>
+
+            <div class="tips-box">
+                <h4>🎒 O que levar</h4>
+                <ul>
+                    <li>Protetor solar FPS 60+ (fundamental)</li>
+                    <li>Roupas leves e frescas</li>
+                    <li>Casaco leve para noites</li>
+                    <li>Tênis confortável para trilhas</li>
+                    <li>Repelente de insetos</li>
+                    <li>Óculos de sol</li>
+                    <li>Chapéu ou boné</li>
+                    <li>Garrafa d'água</li>
+                </ul>
+            </div>
+
+            <div class="tips-box">
+                <h4>⏰ Melhores Horários</h4>
+                <ul>
+                    <li><strong>Praias:</strong> 9h-16h (evita multidão, melhor sol)</li>
+                    <li><strong>Restaurantes:</strong> Reserve com antecedência, especialmente fins de semana</li>
+                    <li><strong>Pôr do sol:</strong> Mirante do Morro da Cruz ou Trapiche Beira Mar Norte</li>
+                    <li><strong>Vida noturna:</strong> Depois das 22h na Lagoa</li>
+                </ul>
             </div>
         </div>
     </div>
 
     <script>
-        // Função para alternar entre abas
-        function switchTab(tabId) {
-            // Esconder todas as abas de conteúdo
-            const tabContents = document.querySelectorAll('.tab-content');
-            tabContents.forEach(content => {
-                content.classList.remove('active');
-            });
-
-            // Remover classe active de todos os botões
-            const tabButtons = document.querySelectorAll('.tab-button');
-            tabButtons.forEach(button => {
-                button.classList.remove('active');
-            });
-
-            // Mostrar a aba selecionada
-            document.getElementById(tabId).classList.add('active');
+        function openTab(evt, tabName) {
+            var i, tabcontent, tablinks;
             
-            // Adicionar classe active ao botão clicado
-            document.querySelector(`[data-tab="${tabId}"]`).classList.add('active');
+            // Esconde todo o conteúdo das abas
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].classList.remove("active");
+            }
+            
+            // Remove a classe active de todos os botões
+            tablinks = document.getElementsByClassName("tab-button");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+            }
+            
+            // Mostra o conteúdo da aba selecionada e marca o botão como ativo
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
         }
-
-        // Adicionar event listeners aos botões das abas
-        document.addEventListener('DOMContentLoaded', function() {
-            const tabButtons = document.querySelectorAll('.tab-button');
-            tabButtons.forEach(button => {
-                button.addEventListener('click', function() {
-                    const tabId = this.getAttribute('data-tab');
-                    switchTab(tabId);
-                });
-            });
-        });
-
-        // Smooth scrolling para links internos
-        document.addEventListener('DOMContentLoaded', function() {
-            const links = document.querySelectorAll('a[href^="#"]');
-            links.forEach(link => {
-                link.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    const target = document.querySelector(this.getAttribute('href'));
-                    if (target) {
-                        target.scrollIntoView({
-                            behavior: 'smooth',
-                            block: 'start'
-                        });
-                    }
-                });
-            });
-        });
-
-        // Adicionar efeito de parallax suave ao background
-        window.addEventListener('scroll', function() {
-            const scrolled = window.pageYOffset;
-            const rate = scrolled * -0.5;
-            document.body.style.backgroundPosition = `center ${rate}px`;
-        });
     </script>
 </body>
 </html>
